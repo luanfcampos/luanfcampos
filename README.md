@@ -6,7 +6,7 @@
 
 Construo produtos digitais na interseção entre código limpo e UX bem pensada. Meu foco está no ecossistema React, CSS moderno e interfaces que funcionam tão bem quanto parecem.
 
-Atualmente trabalhando na **GERA** (Gestão Eficiente de Resíduos e Ambiente), contribuindo com o desenvolvimento frontend de soluções para gestão ambiental.
+Atualmente trabalhando na **[GERA](https://www.linkedin.com/company/geraapp/)**, contribuindo com o desenvolvimento frontend de soluções para gestão ambiental.
 
 ---
 
